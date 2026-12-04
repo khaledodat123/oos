@@ -1,0 +1,16 @@
+--bare
+-I
+/home/oos/projects/oos/build/desktop
+-I
+/home/oos/projects/oos/build/desktop/OOS/Desktop
+-I
+/home/oos/projects/oos/build/desktop
+-I
+/usr/lib/aarch64-linux-gnu/qt6/qml
+--resource
+/home/oos/projects/oos/build/desktop/.qt/rcc/qmake_OOS_Desktop.qrc
+--resource
+/home/oos/projects/oos/build/desktop/.qt/rcc/oos-desktop_raw_qml_0.qrc
+/home/oos/projects/oos/desktop/Main.qml
+--json
+/home/oos/projects/oos/build/desktop/oos-desktop_qmllint.json

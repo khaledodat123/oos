@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/OOS/Desktop">/home/oos/projects/oos/build/desktop/OOS/Desktop</file>
+
+  </qresource>
+</RCC>

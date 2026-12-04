@@ -1,0 +1,6 @@
+module OOS.Desktop
+typeinfo oos-desktop.qmltypes
+prefer :/qt/qml/OOS/Desktop/
+Main 1.0 Main.qml
+depends QtQuick
+

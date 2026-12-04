@@ -1,0 +1,14 @@
+-rootPath
+/home/oos/projects/oos/desktop
+-cmake-output
+-output-file
+/home/oos/projects/oos/build/desktop/.qt/qml_imports/oos-desktop_conf.cmake
+-importPath
+/home/oos/projects/oos/build/desktop
+-importPath
+/home/oos/projects/oos/build/desktop/OOS/Desktop
+-importPath
+/usr/lib/aarch64-linux-gnu/qt6/qml
+-qrcFiles
+/home/oos/projects/oos/build/desktop/.qt/rcc/qmake_OOS_Desktop.qrc
+/home/oos/projects/oos/build/desktop/.qt/rcc/oos-desktop_raw_qml_0.qrc

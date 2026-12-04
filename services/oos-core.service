@@ -1,0 +1,13 @@
+[Unit]
+Description=OOS Core Service
+After=basic.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/oos/core/main.py
+
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

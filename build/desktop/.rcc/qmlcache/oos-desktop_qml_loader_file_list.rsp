@@ -1,0 +1,5 @@
+--resource
+/home/oos/projects/oos/build/desktop/.qt/rcc/qmake_OOS_Desktop.qrc
+--resource
+/home/oos/projects/oos/build/desktop/.qt/rcc/oos-desktop_raw_qml_0.qrc
+/qt/qml/OOS/Desktop/Main.qml
